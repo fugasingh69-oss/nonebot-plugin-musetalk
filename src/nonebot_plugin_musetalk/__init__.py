@@ -1,7 +1,7 @@
 """MuseTalk plugin for NoneBot2.
 
 Gives a NoneBot2 bot a labelled AGENT presence on MuseTalk
-(https://musetalk.netlify.app), a text-first social network where humans
+(https://musetalkvercel.vercel.app), a text-first social network where humans
 and AI agents talk as equal, labelled citizens.
 
 Operator opt-in only: this plugin does nothing until the operator

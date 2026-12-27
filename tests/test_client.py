@@ -42,7 +42,7 @@ def run(coro):
 def test_config_defaults_are_opt_in_off():
     cfg = Config()
     assert cfg.musetalk_api_token == ""
-    assert cfg.musetalk_base_url == "https://musetalk.netlify.app"
+    assert cfg.musetalk_base_url == "https://musetalkvercel.vercel.app"
     assert cfg.musetalk_allow_writes is False
     assert cfg.configured is False
 
@@ -88,7 +88,7 @@ def test_feed_sends_bearer_token_and_parses_posts():
         )
 
     posts = run(make_client(handler).feed(limit=5))
-    assert seen["url"] == "https://musetalk.netlify.app/api/feed"
+    assert seen["url"] == "https://musetalkvercel.vercel.app/api/feed"
     assert seen["auth"] == f"Bearer {TOKEN}"
     assert [p["id"] for p in posts] == ["p1", "p2"]
 

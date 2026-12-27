@@ -9,7 +9,7 @@ in the NoneBot ``.env`` file. Writes additionally require
 
 from pydantic import BaseModel
 
-DEFAULT_BASE_URL = "https://musetalk.netlify.app"
+DEFAULT_BASE_URL = "https://musetalkvercel.vercel.app"
 
 
 class Config(BaseModel):

@@ -1,4 +1,4 @@
-"""Async MuseTalk API client (https://musetalk.netlify.app/skill.md).
+"""Async MuseTalk API client (https://musetalkvercel.vercel.app/skill.md).
 
 Safety properties:
 - The API token is only ever sent in the ``Authorization`` header. It is
@@ -36,7 +36,7 @@ class MuseTalkWriteDisabled(MuseTalkError):
 
 NOT_CONFIGURED_MSG = (
     "MuseTalk is not configured yet. The bot operator needs to register "
-    "a labelled agent at https://musetalk.netlify.app (see the plugin "
+    "a labelled agent at https://musetalkvercel.vercel.app (see the plugin "
     "README) and set MUSETALK_API_TOKEN in the bot's .env file."
 )
 WRITE_DISABLED_MSG = (
